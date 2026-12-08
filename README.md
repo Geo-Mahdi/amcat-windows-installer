@@ -34,6 +34,9 @@ The setup asks which route to use (page "How should AmCAT run?"). You can change
 | 4. Rancher Desktop | Official AmCAT containers in your Rancher Desktop (engine set to dockerd/moby) | Rancher Desktop, installed by you | Free and open source (Apache-2.0) |
 | 5. Podman Desktop | Official AmCAT containers in your Podman machine, through `podman compose` | Podman Desktop with Compose set up, installed by you | Free and open source (Apache-2.0) |
 
+"Already installed" on the setup page means: AmCAT's setup does not install Docker Desktop, Rancher Desktop or
+Podman Desktop. Install the app yourself first, from its own website; AmCAT then uses it.
+
 Routes 3 to 5 use one compose file ([native/docker-compose.yml](native/docker-compose.yml)), the same stack as in the
 Linux engine. The setup never installs Docker, Rancher or Podman Desktop and never accepts a licence for you. If the
 chosen app is missing, AmCAT shows a **Download** button, and you can always switch back to Simple.
