@@ -13,6 +13,14 @@
 - Docker, Rancher and Podman Desktop routes (0.4.0): code only. They use the same compose file as the Linux engine;
   not run against a real Docker, Rancher or Podman Desktop.
 
+## Tested on Windows (8 December 2026, Windows 11 Education, user without administrator rights)
+
+- Setup page "How should AmCAT run?" shows the five choices.
+- Simple route: Elasticsearch started on 127.0.0.1:9200 and created the AmCAT system indexes, the AmCAT server started
+  on 127.0.0.1:5000, and the launcher reported "AmCAT is running at http://localhost" about a minute after start.
+- Silent uninstall (`Uninstall AmCAT.exe /S`) removed the program folder, both shortcuts and the Apps entry; no Run
+  entry was left.
+
 ## Not tested yet
 
 Everything on real Windows. Test PC available: Windows 11 Education (build 26300), 28 GB, user without administrator
